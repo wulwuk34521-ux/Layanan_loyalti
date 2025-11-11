@@ -1,0 +1,262 @@
+{
+    "customers": [
+        {
+            "id": 1,
+            "name": "John Doe",
+            "email": "john.doe@example.com",
+            "membership_tier": "Gold",
+            "total_points": 450,
+            "next_reward_threshold": 3000,
+            "birthday_month": 5
+        },
+        {
+            "id": 2,
+            "name": "Jane Smith",
+            "email": "jane.smith@example.com",
+            "membership_tier": "Silver",
+            "total_points": 1200,
+            "next_reward_threshold": 1500,
+            "birthday_month": 8
+        },
+        {
+            "name": "Lyanaa",
+            "email": "lyanaa@gmail.com",
+            "membership_tier": "Silver",
+            "total_points": 1250,
+            "next_reward_threshold": "1000",
+            "birthday_month": "5",
+            "id": 3
+        },
+        {
+            "name": "Cristian Yu",
+            "email": "crstianyy@gmail.com",
+            "membership_tier": "Platinum",
+            "total_points": 3800,
+            "next_reward_threshold": "1000",
+            "birthday_month": "1",
+            "id": 4
+        }
+    ],
+    "transactions": [
+        {
+            "id": 1,
+            "customer_id": 1,
+            "date": "2025-10-12",
+            "store": "Grocery Store A",
+            "description": "Weekly groceries",
+            "amount": 120.5,
+            "points_earned": 120,
+            "status": "Completed"
+        },
+        {
+            "id": 2,
+            "customer_id": 1,
+            "date": "2025-10-10",
+            "store": "Electronics Shop",
+            "description": "New headphones",
+            "amount": 350,
+            "points_earned": 350,
+            "status": "Completed"
+        },
+        {
+            "id": 3,
+            "customer_id": 2,
+            "date": "2025-10-08",
+            "store": "Clothing Boutique",
+            "description": "Winter jacket",
+            "amount": 85.75,
+            "points_earned": 85,
+            "status": "Completed"
+        },
+        {
+            "customer_id": 1,
+            "date": "2025-10-18",
+            "store": "Voucher Redemption",
+            "description": "Redeemed: $10 OFF",
+            "amount": 0,
+            "points_earned": -1000,
+            "status": "Redeemed",
+            "id": 4
+        },
+        {
+            "customer_id": 1,
+            "date": "2025-10-18",
+            "store": "Voucher Redemption",
+            "description": "Redeemed: $10 OFF",
+            "amount": 0,
+            "points_earned": -1000,
+            "status": "Redeemed",
+            "id": 5
+        },
+        {
+            "customer_id": "3",
+            "date": "2025-10-20",
+            "store": "mimake",
+            "description": "mantap",
+            "amount": "10",
+            "points_earned": "100",
+            "status": "Completed",
+            "id": 6
+        },
+        {
+            "customer_id": 3,
+            "date": "2025-10-20",
+            "store": "Voucher Redemption",
+            "description": "Redeemed: cihuyyy",
+            "amount": 0,
+            "points_earned": -100,
+            "status": "Redeemed",
+            "id": 7
+        },
+        {
+            "customer_id": "3",
+            "date": "2025-10-28",
+            "store": "mimake",
+            "description": "serbu",
+            "amount": "60",
+            "points_earned": "100",
+            "status": "Completed",
+            "id": 8
+        },
+        {
+            "customer_id": "3",
+            "date": "2025-10-28",
+            "store": "mimake",
+            "description": "akhir bulan",
+            "amount": "90",
+            "points_earned": "1000",
+            "status": "Completed",
+            "id": 9
+        },
+        {
+            "customer_id": "3",
+            "date": "2025-10-28",
+            "store": "alfa",
+            "description": "serbu",
+            "amount": "8",
+            "points_earned": "100",
+            "status": "Completed",
+            "id": 10
+        },
+        {
+            "customer_id": 4,
+            "date": "2025-11-10",
+            "store": "Penukaran Voucher",
+            "description": "Ditukar: $10 OFF",
+            "amount": 0,
+            "points_earned": -1000,
+            "status": "Ditukarkan",
+            "id": 11
+        },
+        {
+            "customer_id": 4,
+            "date": "2025-11-10",
+            "store": "Penukaran Voucher",
+            "description": "Ditukar: $10 OFF",
+            "amount": 0,
+            "points_earned": -1000,
+            "status": "Ditukarkan",
+            "id": 12
+        },
+        {
+            "customer_id": 4,
+            "date": "2025-11-10",
+            "store": "Penukaran Voucher",
+            "description": "Ditukar: $10 OFF",
+            "amount": 0,
+            "points_earned": -1000,
+            "status": "Ditukarkan",
+            "id": 13
+        },
+        {
+            "customer_id": 4,
+            "date": "2025-11-10",
+            "store": "Penukaran Voucher",
+            "description": "Ditukar: $10 OFF",
+            "amount": 0,
+            "points_earned": -1000,
+            "status": "Ditukarkan",
+            "id": 14
+        },
+        {
+            "customer_id": 4,
+            "date": "2025-11-10",
+            "store": "Penukaran Voucher",
+            "description": "Ditukar: $10 OFF",
+            "amount": 0,
+            "points_earned": -1000,
+            "status": "Ditukarkan",
+            "id": 15
+        },
+        {
+            "customer_id": 4,
+            "date": "2025-11-10",
+            "store": "Penukaran Voucher",
+            "description": "Ditukar: cihuyyy",
+            "amount": 0,
+            "points_earned": -100,
+            "status": "Ditukarkan",
+            "id": 16
+        },
+        {
+            "customer_id": 4,
+            "date": "2025-11-10",
+            "store": "Penukaran Voucher",
+            "description": "Ditukar: $10 OFF",
+            "amount": 0,
+            "points_earned": -1000,
+            "status": "Ditukarkan",
+            "id": 17
+        },
+        {
+            "customer_id": 4,
+            "date": "2025-11-10",
+            "store": "Penukaran Voucher",
+            "description": "Ditukar: cihuyyy",
+            "amount": 0,
+            "points_earned": -100,
+            "status": "Ditukarkan",
+            "id": 18
+        }
+    ],
+    "vouchers": [
+        {
+            "name": "Akhir bulan",
+            "points_required": "100",
+            "description": "Tap ",
+            "stores": [
+                "All Participating Stores"
+            ],
+            "active": true,
+            "id": 1
+        },
+        {
+            "name": "Diskon 50%",
+            "points_required": "1000",
+            "description": "Get",
+            "stores": [
+                "All Participating Stores"
+            ],
+            "active": true,
+            "id": 2
+        }
+    ],
+    "promotions": [
+        {
+            "id": 1,
+            "title": "Double Points Weekend",
+            "description": "Earn double points on all purchases during the upcoming weekend (Oct 18-20).",
+            "valid_from": "2025-10-18",
+            "valid_to": "2025-10-20",
+            "eligibility": [
+                "Gold",
+                "Platinum"
+            ],
+            "active": true
+        }
+    ],
+    "settings": {
+        "points_per_dollar": 1,
+        "current_customer_id": "2"
+    }
+}
